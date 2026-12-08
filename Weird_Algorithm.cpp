@@ -15,7 +15,7 @@ void fast_io() {
     cin.tie(NULL); }
 
 void solve() {
-    int n;
+    lli n;
     cin>>n;
     cout<<n<<' ';
     while(n!=1) {
